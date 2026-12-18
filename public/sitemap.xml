@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+  <!-- Replace https://[YOUR_DOMAIN] with your production domain before deploying -->
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[YOUR_DOMAIN]/en/" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/stay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/stay" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/stay" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/stay" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/cars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/cars" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/cars" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/cars" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/activities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/activities" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/activities" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/activities" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/excursions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/excursions" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/excursions" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/excursions" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/itineraries</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/itineraries" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/itineraries" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/itineraries" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/itineraries/marrakech-3-days</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/itineraries/marrakech-3-days" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/itineraries/marrakech-3-days" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/itineraries/marrakech-3-days" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/itineraries/marrakech-sahara-4-days</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/itineraries/marrakech-sahara-4-days" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/itineraries/marrakech-sahara-4-days" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/itineraries/marrakech-sahara-4-days" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/itineraries/essaouira-weekend-2-days</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/itineraries/essaouira-weekend-2-days" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/itineraries/essaouira-weekend-2-days" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/itineraries/essaouira-weekend-2-days" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/guides" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/guides" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/guides" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/guides/best-riads-marrakech-2-nights</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/guides/best-riads-marrakech-2-nights" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/guides/best-riads-marrakech-2-nights" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/guides/best-riads-marrakech-2-nights" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/guides/how-to-rent-a-car-morocco</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/guides/how-to-rent-a-car-morocco" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/guides/how-to-rent-a-car-morocco" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/guides/how-to-rent-a-car-morocco" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/guides/marrakech-to-sahara-what-to-expect</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/guides/marrakech-to-sahara-what-to-expect" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/guides/marrakech-to-sahara-what-to-expect" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/guides/marrakech-to-sahara-what-to-expect" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/about" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/about" />
+  </url>
+  <url>
+    <loc>https://[YOUR_DOMAIN]/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://[YOUR_DOMAIN]/es/contact" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[YOUR_DOMAIN]/pt/contact" />
+  </url>
+</urlset>
